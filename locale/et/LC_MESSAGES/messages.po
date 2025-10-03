@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-05-04 13:44+0300\n"
-"PO-Revision-Date: 2025-10-01 13:02+0000\n"
+"PO-Revision-Date: 2025-10-04 19:02+0000\n"
 "Last-Translator: Rivo Zängov <rivozangov@gmail.com>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/tt-rss/webui/et/"
 ">\n"
@@ -97,7 +97,7 @@ msgstr "Kasutaja"
 
 #: backend.php:94
 msgid "Power User"
-msgstr ""
+msgstr "Kogenud kasutaja"
 
 #: backend.php:95
 msgid "Administrator"
@@ -121,15 +121,15 @@ msgstr "Laadimine, palun oota..."
 
 #: index.php:162 prefs.php:124 js/App.js:494
 msgid "Communication problem with server."
-msgstr ""
+msgstr "Probleemid ühendamisel serveriga."
 
 #: index.php:165 prefs.php:126
 msgid "Recent entries found in event log."
-msgstr ""
+msgstr "Hiljutised sissekanded sündmuste logis."
 
 #: index.php:168
 msgid "Updates are available from Git."
-msgstr ""
+msgstr "Git-is on saadaval uuendused."
 
 #: index.php:178 js/Headlines.js:662
 msgid "Show articles"
@@ -149,7 +149,7 @@ msgstr ""
 
 #: index.php:184 classes/RPC.php:551
 msgid "Published"
-msgstr ""
+msgstr "Avaldatud"
 
 #: index.php:185 js/Headlines.js:665
 msgid "Unread"
@@ -161,7 +161,7 @@ msgstr "Märkusega"
 
 #: index.php:189
 msgid "Sort articles"
-msgstr ""
+msgstr "Sorteeri artikleid"
 
 #: index.php:193
 msgid "Default"
@@ -186,15 +186,15 @@ msgstr "Märgi loetuks"
 
 #: index.php:210
 msgid "Older than one day"
-msgstr ""
+msgstr "Vanemad kui üks päev"
 
 #: index.php:211
 msgid "Older than one week"
-msgstr ""
+msgstr "Vanemad kui üks nädal"
 
 #: index.php:212
 msgid "Older than two weeks"
-msgstr ""
+msgstr "Vanemad kui kaks nädalat"
 
 #: index.php:227
 msgid "Actions..."
@@ -256,11 +256,11 @@ msgstr ""
 
 #: index.php:269
 msgid "Other actions:"
-msgstr ""
+msgstr "Muud tegevused:"
 
 #: index.php:270
 msgid "Keyboard shortcuts help"
-msgstr ""
+msgstr "Klaviatuuri otseteede abi"
 
 #: index.php:279
 msgid "Logout"
@@ -314,13 +314,15 @@ msgstr "Parooli taastamine"
 #: plugins/bookmarklets/init.php:94 plugins/bookmarklets/init.php:139
 #: plugins/bookmarklets/init.php:157 plugins/bookmarklets/init.php:162
 msgid "Return to Tiny Tiny RSS"
-msgstr ""
+msgstr "Tagasi Tiny Tiny RSS-i"
 
 #: classes/Handler_Public.php:501
 msgid ""
 "You will need to provide valid account name and email. Password reset link "
 "will be sent to your email address."
 msgstr ""
+"Pead sisestama korrektse konto nime ja e-posti aadressi. Parooli taastamise "
+"link saadetakse sinu e-posti aadressile."
 
 #: classes/Handler_Public.php:508 classes/Pref_Feeds.php:680
 #: plugins/bookmarklets/init.php:306 include/login_form.php:122
@@ -335,11 +337,11 @@ msgstr "E-post:"
 #: classes/Handler_Public.php:521
 #, php-format
 msgid "How much is %d + %d:"
-msgstr ""
+msgstr "Kui palju on %d + %d:"
 
 #: classes/Handler_Public.php:527 classes/Pref_Users.php:239
 msgid "Reset password"
-msgstr ""
+msgstr "Taasta parool"
 
 #: classes/Handler_Public.php:538
 msgid "Some of the required form parameters are missing or incorrect."
@@ -351,19 +353,20 @@ msgstr "Mine tagasi"
 
 #: classes/Handler_Public.php:580
 msgid "[tt-rss] Password reset request"
-msgstr ""
+msgstr "[tt-rss] Parooli taastamise päring"
 
 #: classes/Handler_Public.php:590
 msgid "Sorry, login and email combination not found."
 msgstr ""
+"Vabandust, aga sellise kasutajanime ja e-posti kombinatsiooni ei leitud."
 
 #: classes/Handler_Public.php:610
 msgid "Your access level is insufficient to run this script."
-msgstr ""
+msgstr "Sinu ligipääsu tase pole piisav, et seda skripti käivitada."
 
 #: classes/Handler_Public.php:672
 msgid "Database Updater"
-msgstr ""
+msgstr "Andmebaasi uuendaja"
 
 #: classes/Handler_Public.php:685
 #, php-format
@@ -388,7 +391,7 @@ msgstr "Kõik uudisvood"
 #: classes/Pref_Filters.php:288 classes/Pref_Filters.php:489
 #: classes/Pref_Filters.php:492
 msgid "(inverse)"
-msgstr ""
+msgstr "(pööratud)"
 
 #: classes/Pref_Filters.php:284 classes/Pref_Filters.php:488
 #: classes/Pref_Filters.php:491
@@ -399,7 +402,7 @@ msgstr ""
 #: classes/Pref_Filters.php:508
 #, php-format
 msgid "Unknown action: %d"
-msgstr ""
+msgstr "Tundmatu tegevus: %d"
 
 #: classes/Pref_Filters.php:726 js/PrefFilterTree.js:180
 #, java-printf-format, javascript-format, php-format
@@ -470,8 +473,8 @@ msgstr ""
 #, php-format
 msgid "%s (%d rule)"
 msgid_plural "%s (%d rules)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s (%d reegel)"
+msgstr[1] "%s (%d reeglit)"
 
 #: classes/Pref_Filters.php:831
 msgid "matches any rule"
@@ -485,8 +488,8 @@ msgstr ""
 #, php-format
 msgid "(+%d action)"
 msgid_plural "(+%d actions)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "(+%d tegevus)"
+msgstr[1] "(+%d tegevust)"
 
 #: classes/Pref_Filters.php:1029 classes/Digest.php:112
 #: classes/Pref_Feeds.php:253 classes/Feeds.php:1312 classes/OPML.php:571
@@ -580,11 +583,11 @@ msgstr "Ava uues aknas"
 
 #: classes/RPC.php:513 js/Headlines.js:1480
 msgid "Mark below as read"
-msgstr ""
+msgstr "Märgi allolevad loetuks"
 
 #: classes/RPC.php:514 js/Headlines.js:1473
 msgid "Mark above as read"
-msgstr ""
+msgstr "Märgi ülalolevad loetuks"
 
 #: classes/RPC.php:515
 msgid "Scroll down"
@@ -604,7 +607,7 @@ msgstr ""
 
 #: classes/RPC.php:519
 msgid "Select article under cursor"
-msgstr ""
+msgstr "Vali kursori all olev artikkel"
 
 #: classes/RPC.php:520
 msgid "Email article"
@@ -612,7 +615,7 @@ msgstr "Saada artikkel meiliga"
 
 #: classes/RPC.php:521
 msgid "Close/collapse article"
-msgstr ""
+msgstr "Ava/sulge artikkel"
 
 #: classes/RPC.php:522
 msgid "Toggle article expansion (combined mode)"
@@ -624,15 +627,15 @@ msgstr ""
 
 #: classes/RPC.php:525
 msgid "Article selection"
-msgstr ""
+msgstr "Artikli valimine"
 
 #: classes/RPC.php:526
 msgid "Select all articles"
-msgstr ""
+msgstr "Vali kõik artiklid"
 
 #: classes/RPC.php:527
 msgid "Select unread"
-msgstr ""
+msgstr "Vali lugemata"
 
 #: classes/RPC.php:528
 msgid "Select starred"
@@ -640,15 +643,15 @@ msgstr ""
 
 #: classes/RPC.php:529
 msgid "Select published"
-msgstr ""
+msgstr "Vali avaldatud"
 
 #: classes/RPC.php:530
 msgid "Invert selection"
-msgstr ""
+msgstr "Pööra valik"
 
 #: classes/RPC.php:531
 msgid "Deselect everything"
-msgstr ""
+msgstr "Tühista kõigi valimine"
 
 #: classes/RPC.php:532
 msgid "Feed"
@@ -656,7 +659,7 @@ msgstr "Uudisvoog"
 
 #: classes/RPC.php:533
 msgid "Refresh current feed"
-msgstr ""
+msgstr "Värskenda praegust uudisvoogu"
 
 #: classes/RPC.php:534
 msgid "Un/hide read feeds"
@@ -664,7 +667,7 @@ msgstr ""
 
 #: classes/RPC.php:535 classes/Pref_Feeds.php:952 js/CommonDialogs.js:34
 msgid "Subscribe to feed"
-msgstr ""
+msgstr "Telli uudisvoog"
 
 #: classes/RPC.php:536 js/PrefFeedTree.js:114 js/CommonDialogs.js:386
 #: js/Headlines.js:1580 js/Headlines.js:1645 js/FeedTree.js:99
@@ -677,11 +680,11 @@ msgstr ""
 
 #: classes/RPC.php:539
 msgid "Toggle headline grouping"
-msgstr ""
+msgstr "Lülita pealkirjade grupeerimine"
 
 #: classes/RPC.php:540
 msgid "Toggle grid view"
-msgstr ""
+msgstr "Lülita võrgustiku vaadet"
 
 #: classes/RPC.php:541
 msgid "Debug feed update"
@@ -693,7 +696,7 @@ msgstr ""
 
 #: classes/RPC.php:543 js/FeedTree.js:164
 msgid "Mark all feeds as read"
-msgstr ""
+msgstr "Märgi kõik uudisvood loetuks"
 
 #: classes/RPC.php:544
 msgid "Un/collapse current category"
@@ -705,7 +708,7 @@ msgstr ""
 
 #: classes/RPC.php:547
 msgid "Go to"
-msgstr ""
+msgstr "Mine"
 
 #: classes/RPC.php:548 classes/Feeds.php:1175
 msgid "All articles"
@@ -749,7 +752,7 @@ msgstr "Ctrl"
 #: js/CommonDialogs.js:22 js/CommonDialogs.js:323 js/CommonDialogs.js:700
 #: js/PrefHelpers.js:66 js/PrefHelpers.js:821
 msgid "Close this window"
-msgstr ""
+msgstr "Sulge see aken"
 
 #: classes/Pref_Users.php:54 classes/Pref_Users.php:255
 msgid "Registered"
@@ -812,23 +815,23 @@ msgstr "Muutmiseks kliki"
 #, php-format
 msgid "(%d feed)"
 msgid_plural "(%d feeds)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "(%d uudisvoog)"
+msgstr[1] "(%d uudisvoogu)"
 
 #: classes/Pref_Feeds.php:100 classes/Pref_Feeds.php:287
 #: classes/Pref_Feeds.php:330
 #, php-format
 msgid "(%d article / %s)"
 msgid_plural "(%d articles / %s)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "(%d artikkel / %s)"
+msgstr[1] "(%d artiklit / %s)"
 
 #: classes/Pref_Feeds.php:569
 #, php-format
 msgid "(%d day)"
 msgid_plural "(%d days)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "(%d päev)"
+msgstr[1] "(%d päeva)"
 
 #: classes/Pref_Feeds.php:575
 #, php-format
@@ -886,17 +889,17 @@ msgstr "Uuendamise intervall:"
 
 #: classes/Pref_Feeds.php:670 js/CommonDialogs.js:583
 msgid "Article purging:"
-msgstr ""
+msgstr "Artiklite eemaldamine:"
 
 #: classes/Pref_Feeds.php:677 plugins/auth_internal/init.php:85
 #: js/PrefFeedTree.js:455 js/CommonDialogs.js:593
 msgid "Authentication"
-msgstr ""
+msgstr "Autentimine"
 
 #: classes/Pref_Feeds.php:686 plugins/bookmarklets/init.php:313
 #: include/login_form.php:132 js/CommonDialogs.js:602
 msgid "Password:"
-msgstr ""
+msgstr "Parool:"
 
 #: classes/Pref_Feeds.php:693 js/CommonDialogs.js:609
 msgid "Options"
@@ -933,7 +936,7 @@ msgstr "Muuda valitud uudisvooge"
 
 #: classes/Pref_Feeds.php:958 js/PrefFeedTree.js:417
 msgid "Batch subscribe"
-msgstr ""
+msgstr "Hulgi tellimine"
 
 #: classes/Pref_Feeds.php:966
 msgid "Categories"
@@ -961,7 +964,7 @@ msgstr "Ekspordi OPML"
 
 #: classes/Pref_Feeds.php:1032
 msgid "Include tt-rss settings"
-msgstr ""
+msgstr "Kaasa tt-rss seaded"
 
 #: classes/Pref_Feeds.php:1048
 msgid "Display URL"
@@ -1026,7 +1029,7 @@ msgstr ""
 
 #: classes/Feeds.php:394
 msgid "No articles found to display."
-msgstr ""
+msgstr "Ei leitud ühtegi artiklit, mida näidata."
 
 #: classes/Feeds.php:410
 #, php-format
@@ -1043,11 +1046,11 @@ msgstr ""
 
 #: classes/Feeds.php:1171
 msgid "Published articles"
-msgstr ""
+msgstr "Avaldatud artiklid"
 
 #: classes/Feeds.php:1173
 msgid "Fresh articles"
-msgstr ""
+msgstr "Värsked artiklid"
 
 #: classes/Feeds.php:1314
 msgid "Special"
@@ -1061,7 +1064,7 @@ msgstr ""
 #: classes/Feeds.php:1587
 #, php-format
 msgid "Search results: %s"
-msgstr ""
+msgstr "Otsingutulemused: %s"
 
 #: classes/OPML.php:31 classes/OPML.php:35
 msgid "OPML Utility"
@@ -1073,12 +1076,12 @@ msgstr "OPML importimine..."
 
 #: classes/OPML.php:44
 msgid "Return to preferences"
-msgstr ""
+msgstr "Tagasi eelistuste juurde"
 
 #: classes/OPML.php:324
 #, php-format
 msgid "Adding feed: %s"
-msgstr ""
+msgstr "Uudisvoo lisamine: %s"
 
 #: classes/OPML.php:344
 #, php-format
@@ -1088,12 +1091,12 @@ msgstr ""
 #: classes/OPML.php:358
 #, php-format
 msgid "Adding label %s"
-msgstr ""
+msgstr "Sildi lisamine %s"
 
 #: classes/OPML.php:361
 #, php-format
 msgid "Duplicate label: %s"
-msgstr ""
+msgstr "Topelt silt: %s"
 
 #: classes/OPML.php:376
 #, php-format
@@ -1108,7 +1111,7 @@ msgstr ""
 #: classes/OPML.php:571
 #, php-format
 msgid "Processing category: %s"
-msgstr ""
+msgstr "Kategooria töötlemine: %s"
 
 #: classes/OPML.php:613
 #, php-format
@@ -1117,16 +1120,16 @@ msgstr ""
 
 #: classes/OPML.php:625
 msgid "Unable to move uploaded file."
-msgstr ""
+msgstr "Üleslaetud faili liigutamine ebaõnnestus."
 
 #: classes/OPML.php:629
 msgid "Error: please upload OPML file."
-msgstr ""
+msgstr "Viga: Palun laadi üles OPML fail."
 
 #: classes/OPML.php:637
 #, php-format
 msgid "Error: file is not readable: %s"
-msgstr ""
+msgstr "Viga: Fail pole loetav: %s"
 
 #: classes/OPML.php:655
 msgid "Error while parsing document."
@@ -1156,7 +1159,7 @@ msgstr ""
 
 #: classes/Pref_Prefs.php:77
 msgid "Advanced"
-msgstr ""
+msgstr "Lisavalikud"
 
 #: classes/Pref_Prefs.php:88
 msgid "Debugging"
@@ -1208,7 +1211,7 @@ msgstr ""
 
 #: classes/Pref_Prefs.php:105
 msgid "Mark sent articles as read"
-msgstr ""
+msgstr "Märgi saadetud artiklid loetuks"
 
 #: classes/Pref_Prefs.php:106
 msgid "Enable digest"
@@ -1220,7 +1223,7 @@ msgstr ""
 
 #: classes/Pref_Prefs.php:107
 msgid "Try to send around this time"
-msgstr ""
+msgstr "Proovi saata umbes sellel ajal"
 
 #: classes/Pref_Prefs.php:107
 msgid "Time in UTC"
@@ -1228,7 +1231,7 @@ msgstr ""
 
 #: classes/Pref_Prefs.php:108
 msgid "Enable API"
-msgstr ""
+msgstr "Lülita API sisse"
 
 #: classes/Pref_Prefs.php:108
 msgid "Allows accessing this account through the API"
@@ -1236,19 +1239,19 @@ msgstr ""
 
 #: classes/Pref_Prefs.php:109
 msgid "Enable categories"
-msgstr ""
+msgstr "Lülita kategooriad sisse"
 
 #: classes/Pref_Prefs.php:110
 msgid "Maximum age of fresh articles"
-msgstr ""
+msgstr "Värkete artiklite maksmaaine aeg"
 
 #: classes/Pref_Prefs.php:110
 msgid "hours"
-msgstr ""
+msgstr "tundi"
 
 #: classes/Pref_Prefs.php:111
 msgid "Hide read feeds"
-msgstr ""
+msgstr "Peida loetud uudisvood"
 
 #: classes/Pref_Prefs.php:112
 msgid "Always show special feeds"
@@ -1260,7 +1263,7 @@ msgstr ""
 
 #: classes/Pref_Prefs.php:113
 msgid "Long date format"
-msgstr ""
+msgstr "Pikk kuupäeva vorming"
 
 #: classes/Pref_Prefs.php:113
 msgid ""
@@ -1270,7 +1273,7 @@ msgstr ""
 
 #: classes/Pref_Prefs.php:114
 msgid "Automatically show next feed"
-msgstr ""
+msgstr "Näita automaatselt järgmist uudisvoogu"
 
 #: classes/Pref_Prefs.php:114
 msgid "After marking one as read"
@@ -1298,11 +1301,11 @@ msgstr ""
 
 #: classes/Pref_Prefs.php:119
 msgid "SSL client certificate"
-msgstr ""
+msgstr "SSL kliendi sertifikaat"
 
 #: classes/Pref_Prefs.php:121
 msgid "Time zone"
-msgstr ""
+msgstr "Ajavöönd"
 
 #: classes/Pref_Prefs.php:122
 msgid "Group by feed"
@@ -1362,11 +1365,11 @@ msgstr ""
 
 #: classes/Pref_Prefs.php:229
 msgid "The configuration was saved."
-msgstr ""
+msgstr "Seaded on salvestatud."
 
 #: classes/Pref_Prefs.php:271
 msgid "Your personal data has been saved."
-msgstr ""
+msgstr "Sinu isiklikud andmed on salvestatud."
 
 #: classes/Pref_Prefs.php:301
 msgid "Full name:"
@@ -1409,11 +1412,11 @@ msgstr "Sinu parool:"
 
 #: classes/Pref_Prefs.php:455
 msgid "Disable OTP"
-msgstr ""
+msgstr "Lülita ühekordne parool (ÜKP) välja"
 
 #: classes/Pref_Prefs.php:477
 msgid "OTP secret:"
-msgstr ""
+msgstr "Ühekordse parooli salasõna:"
 
 #: classes/Pref_Prefs.php:504
 msgid "Verification code:"
@@ -1421,7 +1424,7 @@ msgstr "Kinnituskood:"
 
 #: classes/Pref_Prefs.php:512
 msgid "Enable OTP"
-msgstr ""
+msgstr "Lülita välhekordne parool (ÜKP) sisse"
 
 #: classes/Pref_Prefs.php:526
 msgid "Personal data"
@@ -1437,7 +1440,7 @@ msgstr "Rakenduste paroolid"
 
 #: classes/Pref_Prefs.php:539
 msgid "Authenticator (OTP)"
-msgstr ""
+msgstr "Autentija (ÜKP)"
 
 #: classes/Pref_Prefs.php:550
 msgid "Some preferences are only available in default profile."
@@ -1491,7 +1494,7 @@ msgstr "Halda profiile"
 
 #: classes/Pref_Prefs.php:785
 msgid "Reset to defaults"
-msgstr ""
+msgstr "Taasta vaikeväärtused"
 
 #: classes/Pref_Prefs.php:879
 #, php-format
@@ -1507,7 +1510,7 @@ msgstr "Rohkem infot"
 
 #: classes/Pref_Prefs.php:898
 msgid "Enable selected"
-msgstr ""
+msgstr "Lülita valitud sisse"
 
 #: classes/Pref_Prefs.php:901
 msgid "Reload"
@@ -1515,7 +1518,7 @@ msgstr "Laadi uuesti"
 
 #: classes/Pref_Prefs.php:908
 msgid "Check for updates"
-msgstr ""
+msgstr "Otsi uuendusi"
 
 #: classes/Pref_Prefs.php:915
 msgid "Install plugin"
@@ -1527,11 +1530,11 @@ msgstr "Isiklikud andmed /Autentimine"
 
 #: classes/Pref_Prefs.php:976
 msgid "Incorrect one time password"
-msgstr ""
+msgstr "Vale ühekordne parool"
 
 #: classes/Pref_Prefs.php:979 classes/Pref_Prefs.php:1018
 msgid "Incorrect password"
-msgstr ""
+msgstr "Vale parool"
 
 #: classes/Pref_Prefs.php:1033
 #, php-format
@@ -1615,16 +1618,16 @@ msgstr "Värskenda"
 
 #: classes/Pref_System.php:113
 msgid "&lt;&lt;"
-msgstr ""
+msgstr "&lt;&lt;"
 
 #: classes/Pref_System.php:117
 #, php-format
 msgid "Page %d of %d"
-msgstr ""
+msgstr "Lehekülg %d / %d"
 
 #: classes/Pref_System.php:122
 msgid "&gt;&gt;"
-msgstr ""
+msgstr "&gt;&gt;"
 
 #: classes/Pref_System.php:131
 msgid "Severity:"
@@ -1736,7 +1739,7 @@ msgstr ""
 
 #: plugins/share/init.php:277
 msgid "Article not found."
-msgstr ""
+msgstr "Artiklit ei leitud."
 
 #: plugins/share/init.php:282
 msgid "Unshare article"
@@ -1744,7 +1747,7 @@ msgstr ""
 
 #: plugins/share/init.php:283 js/CommonDialogs.js:697
 msgid "Generate new URL"
-msgstr ""
+msgstr "Loo uus URL"
 
 #: plugins/nsfw/init.php:46
 msgid "Not safe for work (click to toggle)"
@@ -1760,12 +1763,12 @@ msgstr ""
 
 #: plugins/nsfw/init.php:117
 msgid "Configuration saved."
-msgstr ""
+msgstr "Seaded on salvestatud."
 
 #: plugins/bookmarklets/init.php:91 js/PrefFeedTree.js:472
 #: js/CommonDialogs.js:113
 msgid "Subscribe"
-msgstr ""
+msgstr "Telli"
 
 #: plugins/bookmarklets/init.php:104
 #, php-format
@@ -1802,7 +1805,7 @@ msgstr ""
 
 #: plugins/bookmarklets/init.php:156
 msgid "Edit subscription options"
-msgstr ""
+msgstr "Muuda tellimuse valikuid"
 
 #: plugins/bookmarklets/init.php:187 plugins/bookmarklets/init.php:364
 msgid "Share with Tiny Tiny RSS"
@@ -1862,7 +1865,7 @@ msgstr ""
 #: plugins/af_psql_trgm/init.php:34
 #, php-format
 msgid "Data saved (%s, %d)"
-msgstr ""
+msgstr "Andmed on salvestatud (%s, %d)"
 
 #: plugins/af_psql_trgm/init.php:125
 msgid "Show related articles"
@@ -1870,7 +1873,7 @@ msgstr "Näita seotud artikleid"
 
 #: plugins/af_psql_trgm/init.php:138
 msgid "Mark similar articles as read (af_psql_trgm)"
-msgstr ""
+msgstr "Märgi sarnased artiklid loetuks (af_psql_trgm)"
 
 #: plugins/af_psql_trgm/init.php:164
 msgid "Minimum similarity:"
@@ -1889,7 +1892,7 @@ msgstr "Minimaalne pealkirja pikkus:"
 
 #: plugins/af_psql_trgm/init.php:187
 msgid "Enable for all feeds."
-msgstr ""
+msgstr "Lülita kõigis uudisvoogudes sisse."
 
 #: plugins/af_psql_trgm/init.php:206
 msgid "Currently enabled for (click to edit):"
@@ -1897,11 +1900,11 @@ msgstr ""
 
 #: plugins/af_psql_trgm/init.php:226
 msgid "Similarity (af_psql_trgm)"
-msgstr ""
+msgstr "Sarnasus (af_psql_trgm)"
 
 #: plugins/af_psql_trgm/init.php:232
 msgid "Mark similar articles as read"
-msgstr ""
+msgstr "Märgi sarnased artiklid loetuks"
 
 #: plugins/note/init.php:24 plugins/note/note.js:16
 msgid "Edit article note"
@@ -2017,15 +2020,15 @@ msgstr ""
 
 #: js/PrefFeedTree.js:491
 msgid "Feeds without recent updates"
-msgstr ""
+msgstr "Uudisvood ilma hiljutiste muudatusteta"
 
 #: js/PrefFeedTree.js:499 js/CommonDialogs.js:235
 msgid "Remove selected feeds?"
-msgstr ""
+msgstr "Eemalda valitud uudisvood?"
 
 #: js/PrefFeedTree.js:500 js/CommonDialogs.js:236
 msgid "Removing selected feeds..."
-msgstr ""
+msgstr "Valitud uudisvoogude eemaldamine..."
 
 #: js/PrefFeedTree.js:541 js/CommonDialogs.js:303
 msgid "Click to edit feed"
@@ -2033,7 +2036,7 @@ msgstr "Uudisvoo muutmiseks kliki"
 
 #: js/Feeds.js:288
 msgid "Your password is at default value"
-msgstr ""
+msgstr "Sinu parool on vaikeparool"
 
 #: js/Feeds.js:290
 msgid ""
@@ -2043,11 +2046,11 @@ msgstr ""
 
 #: js/Feeds.js:450
 msgid "Mark all articles as read?"
-msgstr ""
+msgstr "Kas märkida kõik artiklid loetuks?"
 
 #: js/Feeds.js:454
 msgid "Marking all feeds as read..."
-msgstr ""
+msgstr "Kõik uudisvood märgitakse loetuks..."
 
 #: js/Feeds.js:471
 msgid "Mark %w in %s older than 1 day as read?"
@@ -2067,7 +2070,7 @@ msgstr ""
 
 #: js/Feeds.js:483
 msgid "search results"
-msgstr ""
+msgstr "otsingutulemused"
 
 #: js/Feeds.js:483
 msgid "all articles"
@@ -2076,7 +2079,7 @@ msgstr "kõik artiklid"
 #: js/Feeds.js:524
 #, java-printf-format, javascript-format
 msgid "Mark all articles in %s as read?"
-msgstr ""
+msgstr "Märgi kõik artiklid kategoorias %s loetuks?"
 
 #: js/Feeds.js:659
 msgid "Search syntax"
@@ -2135,7 +2138,7 @@ msgstr ""
 
 #: js/App.js:1174 js/App.js:1291 js/CommonDialogs.js:378
 msgid "You can't edit this kind of feed."
-msgstr ""
+msgstr "Seda liiki uudisvoogu ei saa muuta."
 
 #: js/App.js:1246
 msgid "Please enable af_readability first."
@@ -2143,11 +2146,11 @@ msgstr ""
 
 #: js/App.js:1300
 msgid "Please select some feed first."
-msgstr ""
+msgstr "Palun vali esmalt mõned uusidvood."
 
 #: js/App.js:1305
 msgid "You can't unsubscribe from the category."
-msgstr ""
+msgstr "Sa ei saa kategooria tellimusest loobuda."
 
 #: js/App.js:1311 js/CommonDialogs.js:352 js/CommonDialogs.js:393
 #, java-printf-format, javascript-format
@@ -2156,11 +2159,11 @@ msgstr ""
 
 #: js/PrefFilterTree.js:63 js/CommonFilters.js:218
 msgid "in"
-msgstr ""
+msgstr "kategoorias"
 
 #: js/PrefFilterTree.js:66
 msgid "Inverse"
-msgstr ""
+msgstr "Pööratud"
 
 #: js/PrefFilterTree.js:136 js/PrefFilterTree.js:165 js/PrefFilterTree.js:198
 msgid "No filters selected."
@@ -2168,7 +2171,7 @@ msgstr "Ühtegi filtrit pole valitud."
 
 #: js/PrefFilterTree.js:140
 msgid "Combine selected filters?"
-msgstr ""
+msgstr "Kas kombineerida valitud filtrid?"
 
 #: js/PrefFilterTree.js:141
 msgid "Joining filters..."
@@ -2209,7 +2212,7 @@ msgstr ""
 
 #: js/CommonFilters.js:68
 msgid "Articles matching this filter:"
-msgstr ""
+msgstr "Artiklid, mis vastavad sellelel filtrile:"
 
 #: js/CommonFilters.js:70
 #, java-printf-format, javascript-format
@@ -2280,7 +2283,7 @@ msgstr ""
 #: js/Headlines.js:1129 js/Headlines.js:1146 js/Headlines.js:1163
 #: js/Headlines.js:1300
 msgid "No articles selected."
-msgstr ""
+msgstr "Ühtegi artiklit pole valitud."
 
 #: js/Article.js:70
 msgid "Please enter new score for this article:"
@@ -2351,7 +2354,7 @@ msgstr ""
 
 #: js/CommonDialogs.js:184
 msgid "Expand to select feed"
-msgstr ""
+msgstr "Laienda valitud uudisvoogu"
 
 #: js/CommonDialogs.js:196
 #, java-printf-format, javascript-format
@@ -2442,7 +2445,7 @@ msgstr ""
 
 #: js/Headlines.js:649
 msgid "Cancel search"
-msgstr ""
+msgstr "Tühista otsing"
 
 #: js/Headlines.js:663
 msgid "Select..."
@@ -2450,7 +2453,7 @@ msgstr "Vali..."
 
 #: js/Headlines.js:823 js/Headlines.js:877 js/Headlines.js:894
 msgid "Click to open next unread feed."
-msgstr ""
+msgstr "Kliki, et avada järgmine lugemata uudisvoog."
 
 #: js/Headlines.js:891
 msgid "New articles found, reload feed to continue."
@@ -2460,8 +2463,8 @@ msgstr ""
 #, java-printf-format, javascript-format
 msgid "%d article selected"
 msgid_plural "%d articles selected"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d artikkel valitud"
+msgstr[1] "%d artiklit valitud"
 
 #: js/Headlines.js:1171
 #, java-printf-format, javascript-format
@@ -2486,11 +2489,11 @@ msgstr[1] ""
 
 #: js/Headlines.js:1322
 msgid "No article is selected."
-msgstr ""
+msgstr "Ühtegi artiklit pole valitud."
 
 #: js/Headlines.js:1357
 msgid "No articles found to mark"
-msgstr ""
+msgstr "Ei leitud ühtegi artiklit, mida märkida"
 
 #: js/Headlines.js:1359
 #, java-printf-format, javascript-format
@@ -2566,7 +2569,7 @@ msgstr ""
 
 #: js/PrefHelpers.js:145
 msgid "Please select a single profile to clone."
-msgstr ""
+msgstr "Palun vali üks profiil, mida kloonida."
 
 #: js/PrefHelpers.js:153
 msgid ""
@@ -2575,35 +2578,35 @@ msgstr ""
 
 #: js/PrefHelpers.js:154
 msgid "Removing selected profiles..."
-msgstr ""
+msgstr "Valitud profiilide eemaldamine..."
 
 #: js/PrefHelpers.js:163
 msgid "No profiles selected."
-msgstr ""
+msgstr "Ühtegi profiili pole valitud."
 
 #: js/PrefHelpers.js:168
 msgid "Creating profile..."
-msgstr ""
+msgstr "Profiili loomine..."
 
 #: js/PrefHelpers.js:218
 msgid "(active)"
-msgstr ""
+msgstr "(aktiivne)"
 
 #: js/PrefHelpers.js:219
 msgid "(empty)"
-msgstr ""
+msgstr "(tühi)"
 
 #: js/PrefHelpers.js:242
 msgid "Activate selected profile?"
-msgstr ""
+msgstr "Kas aktiveerida valitud profiil?"
 
 #: js/PrefHelpers.js:251
 msgid "Please choose a profile to activate."
-msgstr ""
+msgstr "Palun vali profiil, mida aktiveerida."
 
 #: js/PrefHelpers.js:264
 msgid "Customize stylesheet"
-msgstr ""
+msgstr "KOhandatud stiilileht"
 
 #: js/PrefHelpers.js:280
 msgid ""
@@ -2619,7 +2622,7 @@ msgstr ""
 
 #: js/PrefHelpers.js:329
 msgid "Reset to defaults?"
-msgstr ""
+msgstr "Kas taastada vaikeväärtused?"
 
 #: js/PrefHelpers.js:373
 #, java-printf-format, javascript-format
@@ -2628,11 +2631,11 @@ msgstr ""
 
 #: js/PrefHelpers.js:422
 msgid "Clear data"
-msgstr ""
+msgstr "Tühjenda andmed"
 
 #: js/PrefHelpers.js:425
 msgid "Uninstall"
-msgstr ""
+msgstr "Eemalda"
 
 #: js/PrefHelpers.js:437 js/PrefHelpers.js:596
 msgid "Could not find any plugins for this search query."
@@ -2654,11 +2657,11 @@ msgstr ""
 
 #: js/PrefHelpers.js:478
 msgid "Available plugins"
-msgstr ""
+msgstr "Saadaolevad pluginad"
 
 #: js/PrefHelpers.js:491
 msgid "Plugin installer"
-msgstr ""
+msgstr "Plugaina paigaldaja"
 
 #: js/PrefHelpers.js:494
 #, java-printf-format, javascript-format
@@ -2667,15 +2670,15 @@ msgstr ""
 
 #: js/PrefHelpers.js:509 js/PrefHelpers.js:551 js/PrefHelpers.js:662
 msgid "Operation failed: check event log."
-msgstr ""
+msgstr "Tegevus ebaõnnestus: kontrolli sündmuste logi."
 
 #: js/PrefHelpers.js:513
 msgid "Plugin has been installed."
-msgstr ""
+msgstr "Plugin on paigaldatud."
 
 #: js/PrefHelpers.js:517
 msgid "Plugin is already installed."
-msgstr ""
+msgstr "Plugin on juba paigaldatud."
 
 #: js/PrefHelpers.js:527 js/PrefHelpers.js:679 js/PrefHelpers.js:745
 #, java-printf-format, javascript-format
@@ -2684,62 +2687,62 @@ msgstr ""
 
 #: js/PrefHelpers.js:576
 msgid "Already installed"
-msgstr ""
+msgstr "Juba paigaldatud"
 
 #: js/PrefHelpers.js:587
 #, java-printf-format, javascript-format
 msgid "Updated: %s"
-msgstr ""
+msgstr "Uuendatud: %s"
 
 #: js/PrefHelpers.js:604
 msgid "Looking for plugins..."
-msgstr ""
+msgstr "Pluginate otsimine..."
 
 #: js/PrefHelpers.js:623 js/PrefHelpers.js:765
 msgid "Close"
-msgstr ""
+msgstr "Sulge"
 
 #: js/PrefHelpers.js:641
 msgid "Update plugins"
-msgstr ""
+msgstr "Uuenda pluginaid"
 
 #: js/PrefHelpers.js:656
 msgid "Updating, please wait..."
-msgstr ""
+msgstr "Uuendamine, palun oota..."
 
 #: js/PrefHelpers.js:680
 msgid "Update done."
-msgstr ""
+msgstr "Uuendus on sooritatud."
 
 #: js/PrefHelpers.js:704
 msgid "No updates available"
-msgstr ""
+msgstr "Ühtegi uuendust pole saadaval"
 
 #: js/PrefHelpers.js:716
 #, java-printf-format, javascript-format
 msgid "Checking: %s"
-msgstr ""
+msgstr "Kontrollimine: %s"
 
 #: js/PrefHelpers.js:723
 #, java-printf-format, javascript-format
 msgid "%s: Operation failed: check event log."
-msgstr ""
+msgstr "%s: Tegevus ebaõnnestus: kontrolli sündmuste logi."
 
 #: js/PrefHelpers.js:746
 msgid "Ready to update"
-msgstr ""
+msgstr "Valmis uuendamiseks"
 
 #: js/PrefHelpers.js:791
 msgid "Please choose an OPML file first."
-msgstr ""
+msgstr "Palun vali esmalt OPML fail."
 
 #: js/PrefHelpers.js:794
 msgid "Importing, please wait..."
-msgstr ""
+msgstr "Importimine, palun oota..."
 
 #: js/PrefHelpers.js:803
 msgid "OPML Import"
-msgstr ""
+msgstr "OPML import"
 
 #: js/PrefHelpers.js:814
 msgid ""
@@ -2753,19 +2756,19 @@ msgstr ""
 
 #: js/PrefUsers.js:19
 msgid "Please enter username:"
-msgstr ""
+msgstr "Palun sisesta kasutajanimi:"
 
 #: js/PrefUsers.js:22
 msgid "Adding user..."
-msgstr ""
+msgstr "Kasutaja lisamine..."
 
 #: js/PrefUsers.js:39 js/PrefUsers.js:60
 msgid "Edit user"
-msgstr ""
+msgstr "Muuda kasutajat"
 
 #: js/PrefUsers.js:136 js/PrefUsers.js:175
 msgid "No users selected."
-msgstr ""
+msgstr "Ühtegi kasutajat pole valitud."
 
 #: js/PrefUsers.js:141
 msgid "Please select one user."
@@ -2773,11 +2776,11 @@ msgstr "Palun vali kasutaja."
 
 #: js/PrefUsers.js:145
 msgid "Reset password of selected user?"
-msgstr ""
+msgstr "Kas nullida valitud kasutaja parool?"
 
 #: js/PrefUsers.js:146
 msgid "Resetting password for selected user..."
-msgstr ""
+msgstr "Valitud kasutaja parooli nullimine..."
 
 #: js/PrefUsers.js:161
 msgid ""
@@ -2831,7 +2834,7 @@ msgstr ""
 
 #: plugins/share/share.js:34
 msgid "Could not change URL."
-msgstr ""
+msgstr "URL-i ei õnnestunud muuta."
 
 #: plugins/share/share.js:42
 msgid "Remove sharing for this article?"
@@ -2851,7 +2854,7 @@ msgstr "Seotud artiklid"
 
 #: plugins/note/note.js:19
 msgid "Saving article note..."
-msgstr ""
+msgstr "Salvesta artikli märkus..."
 
 #: js/PrefFeedTree.js:390
 msgid "Rename category to:"
@@ -2859,7 +2862,7 @@ msgstr ""
 
 #: js/PrefFeedTree.js:466
 msgid "Feeds require authentication."
-msgstr ""
+msgstr "Uudisvood nõuavad autentimist."
 
 #: js/PrefFeedTree.js:555 js/CommonDialogs.js:317
 msgid "Unsubscribe from selected feeds"
@@ -2867,12 +2870,12 @@ msgstr ""
 
 #: js/Feeds.js:295
 msgid "Open Preferences"
-msgstr ""
+msgstr "Ava eelistused"
 
 #: js/Feeds.js:643
 #, javascript-format
 msgid "Search %s..."
-msgstr ""
+msgstr "Otsi %s..."
 
 #: js/Feeds.js:652
 msgid "Used for word stemming"
@@ -2888,7 +2891,7 @@ msgstr ""
 
 #: js/App.js:653
 msgid "Additional information"
-msgstr ""
+msgstr "Lisainfo"
 
 #: js/CommonFilters.js:66
 msgid "No recent articles matching this filter have been found."
@@ -2912,7 +2915,7 @@ msgstr ""
 
 #: js/CommonFilters.js:467
 msgid "Apply actions"
-msgstr ""
+msgstr "Rakenda tegevused"
 
 #: js/Article.js:205
 msgid "Attachments"
@@ -2920,7 +2923,7 @@ msgstr "Lisatud failid"
 
 #: js/Article.js:317 js/Headlines.js:554
 msgid "Edit tags for this article"
-msgstr ""
+msgstr "Muuda silte selles artiklis"
 
 #: js/CommonDialogs.js:18
 msgid ""
@@ -2930,15 +2933,15 @@ msgstr ""
 
 #: js/CommonDialogs.js:53
 msgid "Feed or site URL"
-msgstr ""
+msgstr "Uudisvoo või saidi URL"
 
 #: js/CommonDialogs.js:73
 msgid "Available feeds"
-msgstr ""
+msgstr "Saadaolevad uudisvood"
 
 #: js/CommonDialogs.js:106
 msgid "This feed requires authentication."
-msgstr ""
+msgstr "See uudisvoog nõuab autentimist."
 
 #: js/CommonDialogs.js:320
 msgid "Debug selected feeds"
@@ -2946,7 +2949,7 @@ msgstr ""
 
 #: js/CommonDialogs.js:531
 msgid "Feed title"
-msgstr ""
+msgstr "Uudisvoo pealkiri"
 
 #: js/CommonDialogs.js:538
 msgid "Feed URL"
@@ -3031,7 +3034,7 @@ msgstr[1] ""
 
 #: js/PrefUsers.js:76
 msgid "Access level: "
-msgstr ""
+msgstr "Ligipääsu tase: "
 
 #: js/PrefUsers.js:92
 msgid "OTP enabled"
